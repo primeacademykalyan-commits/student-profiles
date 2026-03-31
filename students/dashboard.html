@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="logo-box">
+  <img src="FINAL LOGO CORRECTED.png" class="logo">
+</div>
+
+<h1>📊 Dashboard</h1>
+
+<nav>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="report.html">Report</a>
+  <a href="fees.html">Fees</a>
+  <a href="installment.html">Installments</a>
+</nav>
+
+<div class="card counter">
+  👥 Total Students: <span id="studentCount">0</span>
+</div>
+
+<div class="card form">
+  <input id="name" placeholder="Student Name">
+  <input id="standard" placeholder="Standard">
+  <input id="phone" placeholder="Phone Number">
+  <input id="fees" placeholder="Total Fees">
+  <button onclick="addStudent()">➕ Add Student</button>
+</div>
+
+<div class="card">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Std</th>
+<th>Phone</th>
+<th>Total</th>
+<th>Paid</th>
+<th>Remaining</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="tableBody"></tbody>
+</table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

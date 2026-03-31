@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Installments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="logo-box">
+  <img src="FINAL LOGO CORRECTED.png" class="logo">
+</div>
+
+<h1>💸 Installments</h1>
+
+<nav>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="report.html">Report</a>
+  <a href="fees.html">Fees</a>
+  <a href="installment.html">Installments</a>
+</nav>
+
+<div class="card form">
+  <select id="studentSelect"></select>
+  <input id="installAmount" placeholder="Enter Amount">
+  <button onclick="addInstallment()">💳 Add Payment</button>
+</div>
+
+<div class="card">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Total</th>
+<th>Paid</th>
+<th>Remaining</th>
+</tr>
+</thead>
+<tbody id="installTable"></tbody>
+</table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
